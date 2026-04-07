@@ -84,6 +84,109 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-MHNP2B8S');</script>
 <!-- End Google Tag Manager -->
+
+<style> 
+    #wa-float{
+  position: fixed !important;;
+  right: 20px;
+  bottom: 20px;
+  width: 55px;
+  height: 55px;
+  z-index: 9999;
+  transform: scale(0);
+  transition: transform 0.6s ease;
+}
+
+#wa-float.show{
+  transform: scale(1.15);
+}
+
+#wa-float img{
+  width: 100%;
+  height: auto;
+}
+
+</style>
+<style>
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.flip-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.flip-card {
+  height: 260px;
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+.flip-inner {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+/* Desktop hover */
+@media (hover: hover) {
+  .flip-card:hover .flip-inner {
+    transform: rotateY(180deg);
+  }
+}
+
+/* Mobile click */
+.flip-card.flipped .flip-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-front,
+.flip-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Front */
+.flip-front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Back */
+.flip-back {
+  background: #0f172a;
+  color: #fff;
+  padding: 20px;
+  transform: rotateY(180deg);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.flip-back h3 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.flip-back p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+</style>
 </head>
 
 <body>
@@ -220,7 +323,7 @@ video {
 }
 </style>
 
-</head>
+
 
 <body>
 <div class="th-hero-wrapper hero-1" id="hero" style="background-color: #bed0eb !important;">
@@ -717,86 +820,7 @@ Category Area
             </div>
         </div>
     </section>
-<style>
-* {
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
-}
 
-.flip-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 20px;
-  padding: 20px;
-}
-
-.flip-card {
-  height: 260px;
-  perspective: 1000px;
-  cursor: pointer;
-}
-
-.flip-inner {
-  width: 100%;
-  height: 100%;
-  position: relative;
-  transition: transform 0.6s;
-  transform-style: preserve-3d;
-}
-
-/* Desktop hover */
-@media (hover: hover) {
-  .flip-card:hover .flip-inner {
-    transform: rotateY(180deg);
-  }
-}
-
-/* Mobile click */
-.flip-card.flipped .flip-inner {
-  transform: rotateY(180deg);
-}
-
-.flip-front,
-.flip-back {
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  backface-visibility: hidden;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
-}
-
-/* Front */
-.flip-front img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-/* Back */
-.flip-back {
-  background: #0f172a;
-  color: #fff;
-  padding: 20px;
-  transform: rotateY(180deg);
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  text-align: center;
-}
-
-.flip-back h3 {
-  margin-bottom: 10px;
-  font-size: 20px;
-}
-
-.flip-back p {
-  font-size: 14px;
-  line-height: 1.5;
-}
-
-</style>
 
     <section>
     <a href="eco-commitment.php"><img src="assets/img/ecofriendly.jpeg" style="width:1920px" alt="ecofriendly"></a>
@@ -902,13 +926,15 @@ Category Area
             </div>
         </div>
 
-<a href="https://wa.me/919810801837" target="_blank" id="wa-float">
-  <img src="assets/img/whatsapp.png" alt="WhatsApp">
-</a>
+
 
 
 
     </footer>
+
+    <a href="https://wa.me/919810801837" target="_blank" id="wa-float">
+    <img src="assets/img/whatsapp.png" alt="WhatsApp">
+    </a>
 
 
     <script>
@@ -918,28 +944,7 @@ window.addEventListener("load", function(){
   }, 1200);
 });
 </script>
-<style> 
-    #wa-float{
-  position: fixed !important;;
-  right: 20px;
-  bottom: 20px;
-  width: 55px;
-  height: 55px;
-  z-index: 9999;
-  transform: scale(0);
-  transition: transform 0.6s ease;
-}
 
-#wa-float.show{
-  transform: scale(1.15);
-}
-
-#wa-float img{
-  width: 100%;
-  height: auto;
-}
-
-</style>
       
 
    <!-- Scroll To Top -->

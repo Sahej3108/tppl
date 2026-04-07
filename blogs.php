@@ -320,204 +320,129 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div>
         </div>
     </div>
-   <!-- ==============================
-   START: BLOG CONTENT SECTION (FIXED COLORS)
+   
+
+    <!-- ==============================
+   BLOG CARDS SECTION (MODERN UI)
 ================================= -->
 
 <style>
-.blog-content {
-    background: #ffffff;
-    padding: 40px;
-    border-radius: 10px;
+.blog-section {
+    padding: 60px 0;
 }
 
-.blog-content h2 {
-    color: #0b1422;
-    font-weight: 700;
-    margin-bottom: 20px;
+.blog-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
 }
 
-.blog-content h3 {
-    color: #0b1422;
+.blog-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.blog-card-content {
+    padding: 25px;
+}
+
+.blog-card h3 {
+    font-size: 22px;
     font-weight: 600;
-    margin-top: 30px;
+    color: #0b1422;
+    line-height: 1.4;
 }
 
-.blog-content p {
-    color: #333;
-    font-size: 16px;
-    line-height: 1.7;
+.blog-card p {
+    color: #555;
+    margin-top: 10px;
+    font-size: 15px;
 }
 
-.blog-content ul li {
-    color: #333;
-    margin-bottom: 8px;
+.blog-card:hover {
+    transform: translateY(-8px);
 }
 
-.blog-content table {
-    margin-top: 20px;
-}
-
-.blog-content th {
-    background-color: #0b1422;
-    color: #ffffff;
-}
-
-.blog-content td {
-    color: #333;
+.blog-link {
+    text-decoration: none;
+    color: inherit;
 }
 </style>
 
-<section class="space">
+<section class="blog-section">
     <div class="container">
-        <div class="row justify-content-center">
-            <div class="col-xxl-10 col-lg-10">
+        <div class="row g-4">
 
-                <div class="blog-content">
+            <!-- CARD 1 -->
+            <div class="col-lg-4 col-md-6">
+                <a href="blog-lszh-vs-frls-vs-hffr.php" class="blog-link">
+                    <div class="blog-card">
 
-                    <h2>LSZH vs FRLS vs HFFR Cable: Key Differences, Applications & Complete Comparison (2026 Guide)</h2>
+                        <img src="assets/img/blogs/blog1.jpg" alt="LSZH vs FRLS vs HFFR">
 
-                    <p>A wrong cable choice during a fire can turn deadly within seconds.</p>
+                        <div class="blog-card-content">
+                            <h3>
+                                LSZH vs FRLS vs HFFR Cable: Complete Comparison Guide
+                            </h3>
 
-                    <p>
-                        In modern infrastructure, fire-resistant cables play a critical role in protecting lives, equipment, and property. Whether it’s residential buildings, industrial plants, metro systems, or data centers, selecting the right cable type is essential.
-                    </p>
+                            <p>
+                                A complete guide to understanding the differences between LSZH, FRLS, and HFFR cables in safety, performance, and applications.
+                            </p>
+                        </div>
 
-                    <p>
-                        Among the most commonly used safety cables are LSZH, FRLS, and HFFR cables. While they may appear similar, they differ significantly in fire safety, smoke emission, toxicity, and applications.
-                    </p>
-                    <p>This guide will help you clearly understand the difference and choose the right cable for your needs.</p>
-
-                    <h3>What is LSZH Cable?</h3>
-                    <p>LSZH (Low Smoke Zero Halogen) cables emit minimal smoke and zero toxic gases during fire.</p>
-                    <p>These cables are widely used in environments where human safety and evacuation visibility are critical.</p>
-
-                    <ul>
-                        <li>Zero halogen emission</li>
-                        <li>Very low smoke density</li>
-                        <li>High fire safety</li>
-                        <li>Environment-friendly</li>
-                        <li>Ideal for enclosed spaces</li>
-                    </ul>
-
-                    <h3>What are FRLS Cables?</h3>
-                    <p>FRLS (Flame Retardant Low Smoke) cables are designed to reduce flame spread and emit lower smoke compared to standard PVC cables.</p>
-                    
-
-                    <ul>
-                        <li>Flame retardant</li>
-                        <li>Moderate smoke emission</li>
-                        <li>Cost-effective</li>
-                        <li>Suitable for general wiring</li>
-                        <li>Widely used in residential and commercial applications </li>
-                    </ul>
-
-                    <h3>What is HFFR Cable?</h3>
-                    <p>HFFR (Halogen Free Flame Retardant) cables are designed to be completely halogen-free while offering strong flame resistance.</p>
-                    <p>They are often considered a safer alternative to FRLS cables and are sometimes used interchangeably with LSZH in certain applications.</p>
-
-                    <ul>
-                        <li>Halogen-free composition</li>
-                        <li>Flame retardant properties</li>
-                        <li>Safer than FRLS cables</li>
-                        <li>Used in industrial critical environment</li>
-                        <li>Lower toxicity during fire </li>
-                    </ul>
-
-                    <h3>LSZH vs FRLS vs HFFR (Comparison)</h3>
-
-                    <div class="table-responsive">
-                        <table class="table table-bordered">
-                            <thead>
-                                <tr>
-                                    <th>Feature</th>
-                                    <th>LSZH</th>
-                                    <th>FRLS</th>
-                                    <th>HFFR</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td>Halogen Content</td>
-                                    <td>None</td>
-                                    <td>Present</td>
-                                    <td>None</td>
-                                </tr>
-                                <tr>
-                                    <td>Smoke Emission</td>
-                                    <td>Very Low</td>
-                                    <td>Medium</td>
-                                    <td>Low</td>
-                                </tr>
-                                <tr>
-                                    <td>Toxic Gas</td>
-                                    <td>None</td>
-                                    <td>Yes</td>
-                                    <td>None</td>
-                                </tr>
-                                <tr>
-                                    <td>Fire Safety</td>
-                                    <td>Very High</td>
-                                    <td>Moderate</td>
-                                    <td>High</td>
-                                </tr>
-                                <tr>
-                                    <td>Applications</td>
-                                    <td>Metro, Hospitals</td>
-                                    <td>Homes, Offices</td>
-                                    <td>Industrial, Commercial</td>
-                                </tr>
-                            </tbody>
-                        </table>
                     </div>
-
-                    <h3>Applications</h3>
-                    <p>
-                        LSZH: Metro rail system, Hospitals, Data centers, High-rise buildings <br>
-                        FRLS: Residential wiring, Office buildings, General electrical installations  <br>
-                        HFFR: Industrial plants, Commercial complexes, Critical infrastructure, Environments with high fire risk
-                    </p>
-
-                    <h3>Which Cable Should You Choose?</h3>
-                    <p>Choosing the right cable depends on safety requirements, budget, and application:</p>
-                    <ul>
-                        <li>For maximum safety in public spaces, LSZH is the best choice.</li>
-                        <li>For cost-effective solutions in low-risk environments, FRLS may suffice.</li>
-                        <li>For industrial applications with high fire risk, HFFR offers a good balance of safety and performance.</li>
-                    </ul>
-
-                    <h3>Importance of Cable Compounds</h3>
-                    <p>The performance of any cable depends heavily on the quality of the compound used. </p>
-                    <p>High-quality compounds ensure that cables meet fire safety standards, have low smoke emission, and maintain durability under extreme conditions.</p>
-                    <h3>About Takkar Polychem</h3>
-                    <p>Takkar Polychem is a trusted manufacturer of high-performance cable compounds, including:</p>
-                        <ul>
-                            <li>LSZH/ZHFR Compounds</li>
-                            <li>FRLS PVC Compounds</li>
-                            <li>Advanced cable insulation materials </li>
-                        </ul>
-                    <p>The company provides safe, reliable, and industry-compliant solutions for wire and cable manufacturers.</p>
-
-                    <h3>Conclusion</h3>
-                    <p>
-                       Understanding the difference between LSZH, FRLS, and HFFR cables is crucial for selecting the right solution for safety and performance.
-                    </p>
-                    <p>As safety standards evolve, halogen-free cables such as LSZH and HFFR are becoming the preferred choice across industries.
-                    </p>
-                    <p>For high-quality cable compounds and expert guidance, Takkar Polychem provides reliable solutions tailored to industry needs.
-
-                    </p>
-
-                </div>
-
+                </a>
             </div>
+
+            <!-- CARD 2 -->
+            <div class="col-lg-4 col-md-6">
+                <a href="blog-lszh-vs-frls-vs-hffr.php" class="blog-link">
+                    <div class="blog-card">
+
+                        <img src="assets/img/blog/blog2.jpg" alt="LSZH vs FRLS vs HFFR">
+
+                        <div class="blog-card-content">
+                            <h3>
+                                LSZH vs FRLS vs HFFR Cable: Complete Comparison Guide
+                            </h3>
+
+                            <p>
+                                Learn how fire safety cables differ in smoke emission, toxicity, and real-world industrial applications.
+                            </p>
+                        </div>
+
+                    </div>
+                </a>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="col-lg-4 col-md-6">
+                <a href="blog-lszh-vs-frls-vs-hffr.php" class="blog-link">
+                    <div class="blog-card">
+
+                        <img src="assets/img/blog/blog3.jpg" alt="LSZH vs FRLS vs HFFR">
+
+                        <div class="blog-card-content">
+                            <h3>
+                                LSZH vs FRLS vs HFFR Cable: Complete Comparison Guide
+                            </h3>
+
+                            <p>
+                                Discover which cable is best for metros, hospitals, industrial plants, and high-risk environments.
+                            </p>
+                        </div>
+
+                    </div>
+                </a>
+            </div>
+
         </div>
     </div>
 </section>
 
-<!-- ==============================
-   END: BLOG CONTENT SECTION
-================================= -->
+    
     <!--==============================
 tour Area
 ==============================--
